@@ -28,7 +28,7 @@ eframe = { version = "0.37", default-features = false, features = ["wgpu"] }
 
 [dev-dependencies]
 # Renders the real UI headlessly (wgpu) and clicks it through accessibility labels.
-egui_kittest = { version = "0.37", features = ["wgpu", "snapshot"] }
+egui_kittest = { version = "0.38", features = ["wgpu", "snapshot"] }
 
 [profile.release]
 lto = "thin"

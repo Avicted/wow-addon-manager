@@ -11,7 +11,7 @@ name = "wam-gui"
 path = "src/main.rs"
 
 [dependencies]
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "accesskit", "clipboard", "default_fonts", "glow", "links", "persistence", "wayland", "x11",
 ] }
 egui_extras = { version = "0.37", features = ["svg"] }
@@ -24,7 +24,7 @@ chrono = { version = "0.4", default-features = false, features = ["clock", "std"
 # Windows renders with wgpu (DirectX 12 or Vulkan): eframe's OpenGL backend panics at startup
 # when the driver offers no suitable pixel format (Wine, remote desktop, some VMs).
 [target.'cfg(windows)'.dependencies]
-eframe = { version = "0.37", default-features = false, features = ["wgpu"] }
+eframe = { version = "0.38", default-features = false, features = ["wgpu"] }
 
 [dev-dependencies]
 # Renders the real UI headlessly (wgpu) and clicks it through accessibility labels.
